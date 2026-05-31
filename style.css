@@ -175,3 +175,39 @@ a {
     line-height: 1.8;
     font-size: 18px;
 }
+
+
+.Skills {
+    padding: 80px 9%;
+}
+
+.skillbox {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skillcard {
+    width: 200px;
+    background: #1f0937;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skillcard:hover {
+    transform: translateY(-10px);
+    border: 2px solid rgb(37, 184, 37);
+}
+
+.skillcard i {
+    font-size: 60px;
+    color: rgb(37, 184, 37);
+    margin-bottom: 20px;
+}
+
+.skillcard h2 {
+    color: white;
+}
