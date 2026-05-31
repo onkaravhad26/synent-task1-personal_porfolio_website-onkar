@@ -211,3 +211,20 @@ a {
 .skillcard h2 {
     color: white;
 }
+
+
+.Contact {
+    padding: 80px 9%;
+    text-align: center;
+    color: white;
+}
+
+.contactinfo p {
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.contactinfo i {
+    color: rgb(37, 184, 37);
+    margin-right: 10px;
+}
